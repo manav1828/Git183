@@ -1,3 +1,3 @@
 # Git183
 <br>
-author manav mahajan
+author Manav Mahajan
